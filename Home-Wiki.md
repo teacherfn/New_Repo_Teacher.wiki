@@ -1,8 +1,8 @@
-Welcome to the New_Repo_Teacher wiki!
+_**Welcome to the New_Repo_Teacher wiki!**_
 
 # Heading1
-##_ Heading2_
-### **Heading3**
+## Heading2
+### Heading3
 
 * Bullet point
 * Bullet point
