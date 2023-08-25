@@ -1,4 +1,4 @@
-_**Welcome to the New_Repo_Teacher wiki!**_
+![Google logo](Logo.jpg)_**Welcome to the New_Repo_Teacher wiki!**_
 
 # Heading1
 ## Heading2
