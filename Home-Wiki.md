@@ -7,7 +7,7 @@ _**Welcome to the New_Repo_Teacher wiki!**_
 * Bullet point
 * Bullet point
 * Bullet point
-
+![Google logo](https://github.com/teacherfn/New_Repo_Teacher/blob/main/Logo.jpg)
 
 ***
 
